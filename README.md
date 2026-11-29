@@ -457,3 +457,174 @@ Production build generated successfully. Website performance and mobile function
 ### Next Step
 
 Day 9 – Git, GitHub and Portfolio Project Version Control.
+
+
+## Day 9 – Git and GitHub Integration
+
+### Objective
+Configured Git and uploaded the personal portfolio website source code to a public GitHub repository.
+
+### Tasks Completed
+
+1. Checked Git installation.
+2. Initialized a local Git repository.
+3. Configured the .gitignore file.
+4. Added environment files to Git ignore rules.
+5. Added project files to the Git staging area.
+6. Configured Git username and email.
+7. Created the initial Git commit.
+8. Created a public GitHub repository.
+9. Connected the local project to GitHub using a remote URL.
+10. Renamed the branch from master to main.
+11. Pushed the project source code to GitHub.
+12. Verified the uploaded repository.
+
+### Technologies and Tools Used
+
+- Git
+- GitHub
+- VS Code
+- Git Bash / PowerShell
+- React.js
+- Vite
+
+### Important Git Commands
+
+Check Git Version:
+```bash
+git --version
+```
+
+Initialize Repository:
+```bash
+git init
+```
+
+Check Status:
+```bash
+git status
+```
+
+Add Files:
+```bash
+git add .
+```
+
+Create Commit:
+```bash
+git commit -m "Initial portfolio website"
+```
+
+Connect GitHub Repository:
+```bash
+git remote add origin https://github.com/jhabajrangi01/bajrangi-data-analyst-portfolio.git
+```
+
+Rename Branch:
+```bash
+git branch -M main
+```
+
+Push Code:
+```bash
+git push -u origin main
+```
+
+### GitHub Repository
+
+Repository Name: bajrangi-data-analyst-portfolio
+
+Repository URL:
+https://github.com/jhabajrangi01/bajrangi-data-analyst-portfolio
+
+Visibility: Public
+
+Main Branch: main
+
+### Day 9 Status
+
+Portfolio source code successfully uploaded and verified on GitHub.
+
+### Next Step
+
+Day 10 – Improve Portfolio Content and Project Presentation.
+
+
+## Day 10 – Professional Project Presentation
+
+### Objective
+Improved the portfolio Projects section by adding detailed project descriptions and actual Power BI dashboard screenshots.
+
+### Tasks Completed
+
+1. Improved QuickCart 360 project description.
+2. Added project technologies and key work highlights.
+3. Added four QuickCart 360 dashboard screenshots.
+4. Added QuickCart 360 project demo video.
+5. Improved Sales Data Analysis project description.
+6. Added four Sales Data Analysis dashboard screenshots.
+7. Organized screenshots into separate project galleries.
+8. Removed duplicate Sales Data Analysis project card.
+9. Improved project bullet point alignment.
+10. Verified project images and GitHub links.
+
+### Project 1 – QuickCart 360
+
+Technologies:
+- SQL
+- Python
+- Power BI
+
+Dashboard Screenshots:
+- Executive Overview
+- Customer Analytics
+- Order & Product Analytics
+- Sales & Region Analytics
+
+Media:
+- Four dashboard screenshots
+- Project demo video
+
+GitHub:
+https://github.com/jhabajrangi01/quickcart-360
+
+### Project 2 – Sales Data Analysis Dashboard
+
+Technologies:
+- SQL
+- Power BI
+
+Dashboard Screenshots:
+- Sales Overview
+- Sales, Profit & Quantity Comparison
+- Edit Interaction
+- Top & Bottom 5 Product Analysis
+
+GitHub:
+https://github.com/jhabajrangi01/Sales-Data-Analysis
+
+### Important Files Updated
+
+- src/App.jsx
+- src/App.css
+- public/quickcart360-media/
+- public/sales-data-analysis-4-images/
+
+### Testing Results
+
+- [x] QuickCart 360 gallery
+- [x] QuickCart 360 video player visible
+- [x] Sales Data Analysis gallery
+- [x] Four screenshots for each project
+- [x] Duplicate project removed
+- [x] Project descriptions and technologies
+- [x] GitHub links
+- [x] Mobile gallery layout
+
+### Day 10 Status
+
+Project presentation and dashboard galleries successfully added.
+
+### Next Step
+
+Day 11 – Professional Portfolio Profile and Visual Improvements.

@@ -1,0 +1,17 @@
+QuickCart 360 portfolio assets
+
+Place this entire extracted folder inside your React project's public folder, so the final paths are:
+public/quickcart360/quickcart360-overview.png
+public/quickcart360/quickcart360-customer-analytics.png
+public/quickcart360/quickcart360-order-product-analytics.png
+public/quickcart360/quickcart360-sales-region-analytics.png
+public/quickcart360/quickcart360-demo.mp4
+
+Suggested mapping:
+- overview: Executive Overview dashboard screenshot
+- customer-analytics: Customer Analytics screenshot
+- order-product-analytics: Order & Product Analytics screenshot
+- sales-region-analytics: Sales & Region Analytics screenshot
+- demo: supplied MP4 screen recording (about 109 seconds)
+
+Use these public paths in JSX as /quickcart360/<filename>.

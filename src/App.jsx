@@ -106,41 +106,188 @@ function App() {
           </div>
         </section>
 
+
+
         <section id="projects">
-          <h2>Projects</h2>
+          <h2>My Projects</h2>
+
+          {/* Project 1 - QuickCart 360 */}
 
           <article className="project-card">
             <h3>QuickCart 360 – Sales Analytics Dashboard</h3>
+
             <p>
-              An end-to-end retail analytics project to explore customer behavior,
-              product performance, and regional sales.
+              An end-to-end retail analytics project developed to analyze
+              customer behavior, product performance, order trends, and
+              regional sales data.
             </p>
-            <p><strong>Tools:</strong> SQL, Python, Power BI</p>
-            <a
-              href="https://github.com/jhabajrangi01/quickcart-360"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View Project on GitHub
-            </a>
+
+            <p>
+              <strong>Technologies:</strong> SQL, Python, Power BI
+            </p>
+
+            <p><strong>Key Work:</strong></p>
+
+            <ul>
+              <li>Created a relational database with four tables.</li>
+              <li>Analyzed customer and order information.</li>
+              <li>Explored product performance and sales trends.</li>
+              <li>Developed dashboards for business insights.</li>
+            </ul>
+
+            <p>
+              <strong>Dashboard Sections:</strong>{' '}
+              Overview, Customer Analytics, Order & Product Analytics,
+              Sales & Region Analytics.
+            </p>
+
+            <div className="project-gallery">
+
+              <figure>
+                <img
+                  src="/quickcart360-media/quickcart360/quickcart360-overview.png"
+                  alt="QuickCart 360 Executive Overview Dashboard"
+                  loading="lazy"
+                />
+                <figcaption>Executive Overview</figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="/quickcart360-media/quickcart360/quickcart360-customer-analytics.png"
+                  alt="QuickCart 360 Customer Analytics Dashboard"
+                  loading="lazy"
+                />
+                <figcaption>Customer Analytics</figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="/quickcart360-media/quickcart360/quickcart360-order-product-analytics.png"
+                  alt="QuickCart 360 Order and Product Analytics Dashboard"
+                  loading="lazy"
+                />
+                <figcaption>Order & Product Analytics</figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="/quickcart360-media/quickcart360/quickcart360-sales-region-analytics.png"
+                  alt="QuickCart 360 Sales and Region Analytics Dashboard"
+                  loading="lazy"
+                />
+                <figcaption>Sales & Region Analytics</figcaption>
+              </figure>
+
+            </div>
+
+            <div className="project-demo">
+              <h4>QuickCart 360 – Project Demo</h4>
+
+              <video
+                controls
+                preload="metadata"
+                poster="/quickcart360-media/quickcart360/quickcart360-overview.png"
+              >
+                <source
+                  src="/quickcart360-media/quickcart360/quickcart360-demo.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support video playback.
+              </video>
+            </div>
+
+            <p className="project-link">
+              <a
+                href="https://github.com/jhabajrangi01/quickcart-360"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Project on GitHub
+              </a>
+            </p>
           </article>
+
+          {/* Project 2 - Sales Data Analysis */}
 
           <article className="project-card">
             <h3>Sales Data Analysis Dashboard</h3>
+
             <p>
-              An interactive dashboard to analyze sales, profit, product performance,
-              and business trends using sales transaction data.
+              An interactive sales analytics dashboard designed to explore
+              sales performance, profitability, product performance,
+              and business trends using transaction data.
             </p>
-            <p><strong>Tools:</strong> SQL, Power BI</p>
-            <a
-              href="https://github.com/jhabajrangi01/Sales-Data-Analysis"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View Project on GitHub
-            </a>
+
+            <p>
+              <strong>Technologies:</strong> SQL, Power BI
+            </p>
+
+            <p><strong>Key Work:</strong></p>
+
+            <ul>
+              <li>Analyzed sales transaction data.</li>
+              <li>Explored sales and profit performance.</li>
+              <li>Evaluated product performance.</li>
+              <li>Presented business trends through dashboard visuals.</li>
+            </ul>
+
+            <h4>Dashboard Screenshots</h4>
+
+            <div className="project-gallery">
+
+              <figure>
+                <img
+                  src="/sales-data-analysis-4-images/sales-data-analysis/sales-data-analysis-overview.png"
+                  alt="Sales Data Analysis Overview Dashboard"
+                  loading="lazy"
+                />
+                <figcaption>Sales Overview</figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="/sales-data-analysis-4-images/sales-data-analysis/sales-data-analysis-comparison.png"
+                  alt="Sales Profit and Quantity Comparison"
+                  loading="lazy"
+                />
+                <figcaption>Sales, Profit & Quantity Comparison</figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="/sales-data-analysis-4-images/sales-data-analysis/sales-data-analysis-edit-interaction.png"
+                  alt="Sales Dashboard Edit Interaction"
+                  loading="lazy"
+                />
+                <figcaption>Edit Interaction</figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  src="/sales-data-analysis-4-images/sales-data-analysis/sales-data-analysis-top-bottom-products.png"
+                  alt="Top and Bottom 5 Product Analysis"
+                  loading="lazy"
+                />
+                <figcaption>Top & Bottom 5 Product Analysis</figcaption>
+              </figure>
+
+            </div>
+
+            <p className="project-link">
+              <a
+                href="https://github.com/jhabajrangi01/Sales-Data-Analysis"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Project on GitHub
+              </a>
+            </p>
           </article>
+
         </section>
+
+
         <section id="education">
           <h2>Education</h2>
 
