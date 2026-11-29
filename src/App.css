@@ -1,0 +1,493 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7fb;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* Header */
+
+header {
+  background-color: #ffffff;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+  margin: 0;
+  color: #1d4ed8;
+  font-size: 24px;
+}
+
+/* Desktop Navigation */
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: #374151;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #1d4ed8;
+}
+
+/* Hamburger Button */
+
+.hamburger-menu {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #1d4ed8;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 6px 8px;
+  line-height: 1;
+}
+
+.hamburger-menu:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+/* Main Content */
+
+main {
+  width: min(1100px, 90%);
+  margin: 30px auto;
+}
+
+/* Sections */
+
+section {
+  background-color: #ffffff;
+  margin-bottom: 24px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 20px;
+}
+
+section h2 {
+  margin-top: 0;
+  color: #1d4ed8;
+}
+
+section h3 {
+  margin-bottom: 8px;
+}
+
+/* Articles */
+
+article {
+  margin-bottom: 24px;
+}
+
+article:last-child {
+  margin-bottom: 0;
+}
+
+/* Links */
+
+a {
+  color: #1d4ed8;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #111827;
+  color: #ffffff;
+}
+
+/* Skills */
+
+.skills-group h3 {
+  margin-bottom: 8px;
+}
+
+/* Hero Section */
+
+.hero-section {
+  text-align: center;
+  padding: 60px 30px;
+}
+
+.hero-intro {
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+.hero-section h2 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.hero-section h3 {
+  margin-top: 0;
+  color: #374151;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.hero-buttons a {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+.secondary-btn {
+  border: 1px solid #1d4ed8;
+  color: #1d4ed8;
+}
+
+.primary-btn:hover {
+  background-color: #1e40af;
+}
+
+.secondary-btn:hover {
+  background-color: #eff6ff;
+}
+
+/* Contact Links */
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.contact-links a {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #1d4ed8;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-links a:hover {
+  background-color: #eff6ff;
+}
+
+/* Certifications */
+
+#certifications ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Tablet and Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+  header {
+    align-items: center;
+    gap: 12px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  /* Show Hamburger Button */
+
+  .hamburger-menu {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  /* Hide Navigation by Default */
+
+  header nav.nav-menu {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    flex-basis: 100%;
+    width: 100%;
+    gap: 0;
+    padding-top: 8px;
+  }
+
+  /* Show Navigation When Active */
+
+  header nav.nav-menu.active {
+    display: flex;
+  }
+
+  header nav.nav-menu a {
+    display: block;
+    width: 100%;
+    padding: 10px 4px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  main {
+    width: 92%;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  .hero-section {
+    padding: 40px 20px;
+  }
+
+  .hero-section h2 {
+    font-size: 30px;
+  }
+}
+
+/* Desktop Hamburger Hidden */
+
+@media (min-width: 769px) {
+
+  .hamburger-menu {
+    display: none;
+  }
+
+  header nav.nav-menu {
+    display: flex;
+  }
+}
+
+
+/* =================================
+   DAY 5 - PROFESSIONAL UI DESIGN
+================================= */
+
+/* Project Cards */
+
+.project-card {
+  background-color: #f8fbff;
+  border: 1px solid #e5edff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.project-card h3 {
+  color: #1f2937;
+  margin-top: 0;
+}
+
+.project-card p {
+  margin-bottom: 10px;
+}
+
+.project-card a {
+  font-weight: 600;
+}
+
+/* Skills Cards */
+
+.skills-group {
+  background-color: #f8fbff;
+  border: 1px solid #e5edff;
+  border-left: 4px solid #1d4ed8;
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+
+.skills-group h3 {
+  color: #1f2937;
+  margin-top: 0;
+}
+
+.skills-group p {
+  margin-bottom: 0;
+}
+
+/* Education Cards */
+
+.education-item {
+  background-color: #f8fbff;
+  border: 1px solid #e5edff;
+  border-left: 4px solid #1d4ed8;
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+}
+
+.education-item h3 {
+  margin-top: 0;
+  color: #1f2937;
+}
+
+.education-item p {
+  margin: 6px 0;
+}
+
+/* Section Heading Improvement */
+
+#skills h2,
+#projects h2,
+#education h2 {
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e5edff;
+  margin-bottom: 22px;
+}
+
+/* Smooth Transitions */
+
+nav a,
+.hero-buttons a,
+.contact-links a,
+.project-card,
+.skills-group,
+.education-item {
+  transition: all 0.25s ease;
+}
+
+/* Hover Effects */
+
+.project-card:hover,
+.skills-group:hover,
+.education-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(29, 78, 216, 0.10);
+}
+
+/* Keyboard Accessibility */
+
+a:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 4px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+
+  .project-card {
+    padding: 15px;
+  }
+
+  .skills-group {
+    padding: 15px;
+  }
+
+  .education-item {
+    padding: 15px;
+  }
+
+}
+
+/* DAY 6 - BACK TO TOP BUTTON */
+
+.back-to-top {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: bold;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  z-index: 1000;
+  transition: all 0.25s ease;
+}
+
+.back-to-top:hover {
+  background-color: #1e40af;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 768px) {
+  .back-to-top {
+    right: 16px;
+    bottom: 18px;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+}
+
+/* Day 6 - Contact Email */
+
+.contact-email {
+  margin-top: 15px;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.contact-email a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.contact-email a:hover {
+  text-decoration: underline;
+}
+
+/* Day 6 - Resume Actions */
+
+.resume-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.resume-actions a {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #1d4ed8;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.resume-actions a:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
