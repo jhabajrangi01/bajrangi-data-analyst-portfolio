@@ -913,3 +913,68 @@ Website quality audit and cross-browser testing completed successfully.
 
 ### Next Step
 Day 16 – Portfolio Deployment Preparation and Netlify Setup.
+
+
+## Day 16 – Portfolio Deployment Using Netlify
+
+### Objective
+Deployed the React and Vite portfolio website using Netlify and connected it with GitHub for automatic deployment.
+
+### Tasks Completed
+
+1. Verified the latest production build.
+2. Checked Git status and pending changes.
+3. Added updated files to Git staging.
+4. Created a new Git commit.
+5. Pushed the latest code to GitHub.
+6. Created a Netlify account.
+7. Connected the GitHub account with Netlify.
+8. Granted access only to the portfolio repository.
+9. Imported the portfolio GitHub repository.
+10. Configured production build settings.
+11. Generated the production deployment.
+12. Enabled public website visibility.
+13. Opened the live portfolio without logging in.
+14. Verified dashboard screenshots on the live website.
+15. Tested QuickCart 360 demo video playback.
+
+### Deployment Configuration
+
+- Hosting Platform: Netlify
+- Source Control: GitHub
+- Framework: React.js
+- Build Tool: Vite
+- Deployment Branch: main
+- Build Command: npm run build
+- Publish Directory: dist
+
+### Live Website
+
+https://bajrangi-kumar-jha.netlify.app/
+
+### GitHub Repository
+
+https://github.com/jhabajrangi01/bajrangi-data-analyst-portfolio
+
+### Testing Results
+
+- [x] Production build successful
+- [x] GitHub repository connected
+- [x] Netlify deployment successful
+- [x] Website visibility set to public
+- [x] Live website accessible without login
+- [x] Profile photo loading
+- [x] QuickCart dashboard images loading
+- [x] Sales dashboard images loading
+- [x] QuickCart demo video playback
+- [x] Portfolio sections visible
+
+### Automatic Deployment
+
+Netlify is connected to the GitHub main branch. New commits pushed to main can automatically trigger a new production deployment.
+
+### Day 16 Status
+Portfolio website successfully deployed and made publicly accessible through Netlify.
+
+### Next Step
+Day 17 – Domain Setup, Custom URL and Website Branding.
