@@ -628,3 +628,288 @@ Project presentation and dashboard galleries successfully added.
 ### Next Step
 
 Day 11 – Professional Portfolio Profile and Visual Improvements.
+
+
+## Day 11 – Professional Profile and Visual Improvements
+
+### Objective
+Improved the personal branding and professional presentation of the portfolio website.
+
+### Tasks Completed
+
+1. Added a professional profile photo to the Home section.
+2. Created a circular profile image using CSS.
+3. Designed a two-column desktop hero layout.
+4. Added a responsive mobile hero layout.
+5. Added professional skill badges:
+   - SQL
+   - Python
+   - Microsoft Excel
+   - Power BI
+6. Added About Me highlight cards.
+7. Displayed MCA and BCA academic achievements.
+8. Highlighted two Data Analytics projects.
+9. Added core technical skills highlights.
+10. Tested profile and About sections on mobile screens.
+
+### Technologies Used
+
+- React.js
+- JavaScript
+- CSS
+- CSS Flexbox
+- CSS Grid
+- CSS Media Queries
+
+### Important Files Updated
+
+- src/App.jsx
+- src/App.css
+- public/profile.jpg
+
+### Testing Results
+
+- [x] Profile photo visibility
+- [x] Circular profile image
+- [x] Desktop hero layout
+- [x] Mobile hero layout
+- [x] Professional skill badges
+- [x] About Me highlight cards
+- [x] Mobile card layout
+- [x] Text alignment and responsiveness
+
+### Day 11 Status
+
+Professional profile presentation and About Me highlights successfully implemented and tested.
+
+### Next Step
+
+Day 12 – Detailed Project Case Studies and Business Insights.
+
+
+## Day 12 – Project Case Studies and Business Insights
+
+### Objective
+Added detailed case studies to both Data Analytics projects to explain business objectives, analytical processes, dashboard KPIs, and business value.
+
+### Project 1 – QuickCart 360
+
+#### Business Objective
+Analyze retail business performance, customer behavior, regional revenue, product sales, order trends, and profitability.
+
+#### Analysis Performed
+- Customer behavior and lifetime value analysis.
+- State-wise and city-wise revenue analysis.
+- Brand and product performance analysis.
+- Order trends and category performance analysis.
+
+#### Data Analysis Workflow
+- Data Preparation
+- Database Design
+- SQL Analysis
+- Python Analysis
+- Power BI Visualization
+
+#### Key Dashboard KPIs
+- Total Revenue: ₹1,082.80M
+- Total Profit: ₹310.38M
+- Total Customers: 10K
+- Total Orders: 50K
+
+#### Dashboard Sections
+- Executive Overview
+- Customer Analytics
+- Order & Product Analytics
+- Sales & Region Analytics
+
+### Project 2 – Sales Data Analysis Dashboard
+
+#### Business Objective
+Analyze sales performance, profitability, product performance, customer orders, and sales trends.
+
+#### Analysis Performed
+- City-wise sales and geographical performance analysis.
+- Sales, profit and quantity comparison.
+- Top and Bottom 5 product performance analysis.
+- Promotion-wise average discount analysis.
+- Sales trends across the 2020–2024 period.
+
+#### Key Dashboard KPIs
+- Total Sales: 122M
+- Total Profit: 12.2M
+- Quantity Sold: 7.1K
+- Number of Orders: 3.51K
+
+#### Business Value
+The dashboards help users monitor business performance, compare product results, understand regional sales distribution, and support data-driven decisions.
+
+### Technologies Used
+- SQL
+- Python
+- Power BI
+- React.js
+- CSS
+
+### Testing Results
+- [x] QuickCart 360 case study
+- [x] QuickCart 360 analysis workflow
+- [x] QuickCart 360 KPI cards
+- [x] Sales Data Analysis case study
+- [x] Sales dashboard KPI cards
+- [x] Dashboard screenshots
+- [x] Mobile layout verification
+
+### Day 12 Status
+Detailed project case studies and business insights successfully added to the portfolio.
+
+### Next Step
+Day 13 – Contact Form Development and Functionality.
+
+
+## Day 13 – Contact Form Development and Functionality
+
+### Objective
+Developed a responsive contact form to allow visitors and recruiters to prepare messages directly from the portfolio website.
+
+### Tasks Completed
+
+1. Created a professional Contact Form.
+2. Added Name input field.
+3. Added Email input field.
+4. Added Subject input field.
+5. Added Message textarea.
+6. Implemented required field validation.
+7. Implemented email format validation.
+8. Integrated Gmail Compose functionality.
+9. Automatically transferred form details into Gmail.
+10. Improved mobile contact form layout.
+11. Adjusted Back to Top button position on mobile.
+
+### Technologies Used
+- React.js
+- JavaScript
+- HTML Forms
+- CSS
+- HTML Form Validation
+- Gmail Compose URL
+
+### Important Files Updated
+- src/App.jsx
+- src/App.css
+
+### Testing Results
+
+- [x] Contact Form design
+- [x] Name field
+- [x] Email field
+- [x] Subject field
+- [x] Message field
+- [x] Required field validation
+- [x] Invalid email validation
+- [x] Gmail Compose integration
+- [x] Automatic message details transfer
+- [x] Mobile responsive testing
+- [x] Back to Top button placement
+
+### Important Note
+The contact form opens a pre-filled Gmail Compose window. Visitors must click Send in Gmail to send the message. No backend email service has been integrated yet.
+
+### Day 13 Status
+Contact Form successfully developed and tested on desktop and mobile screens.
+
+### Next Step
+Day 14 – Website Accessibility and User Experience Improvements.
+
+
+## Day 14 – Website Accessibility and User Experience
+
+### Objective
+Improved website accessibility to make the portfolio easier to navigate using a keyboard and assistive technologies.
+
+### Tasks Completed
+
+1. Added a Skip to Main Content link.
+2. Added an ID to the main content section.
+3. Improved keyboard navigation using the Tab key.
+4. Added visible focus indicators for interactive elements.
+5. Verified descriptive alt text for profile and dashboard images.
+6. Added accessible labels to the hamburger menu.
+7. Added aria-expanded and aria-controls attributes.
+8. Added an accessible label to the main navigation.
+9. Tested navigation using keyboard controls.
+
+### Technologies Used
+- React.js
+- HTML5
+- CSS
+- ARIA Attributes
+- Keyboard Navigation
+
+### Important Files Updated
+- src/App.jsx
+- src/App.css
+
+### Testing Results
+
+- [x] Skip to Main Content
+- [x] Keyboard navigation
+- [x] Visible focus indicators
+- [x] Image alt attributes
+- [x] Hamburger menu accessibility
+- [x] Navigation link testing
+- [x] Contact form keyboard testing
+- [x] Mobile accessibility testing
+
+### Day 14 Status
+Accessibility improvements successfully implemented and manually tested.
+
+### Next Step
+Day 15 – Website Quality Audit and Cross-Browser Testing.
+
+
+## Day 15 – Website Quality Audit and Cross-Browser Testing
+
+### Objective
+Performed website quality checks and tested the portfolio across Microsoft Edge and Google Chrome.
+
+### Tasks Completed
+
+1. Checked the browser Console for JavaScript errors.
+2. Verified all eight dashboard images.
+3. Tested the QuickCart 360 demo video.
+4. Tested the website in Microsoft Edge.
+5. Tested the website in Google Chrome.
+6. Verified desktop navigation.
+7. Tested the mobile hamburger menu.
+8. Tested navigation links on mobile.
+9. Checked project galleries in both browsers.
+10. Verified overall website functionality.
+
+### Tools Used
+- Microsoft Edge
+- Google Chrome
+- Developer Tools
+- Console Panel
+- Responsive Device Emulation
+
+### Testing Results
+
+- [x] Console error check
+- [x] Dashboard images loading
+- [x] Demo video playback
+- [x] Edge desktop testing
+- [x] Edge mobile testing
+- [x] Chrome desktop testing
+- [x] Chrome mobile testing
+- [x] Hamburger menu functionality
+- [x] Navigation links
+- [x] Project gallery testing
+
+### Observation
+A browser lazy-loading intervention warning was observed during testing. No visible JavaScript errors were found.
+
+### Day 15 Status
+Website quality audit and cross-browser testing completed successfully.
+
+### Next Step
+Day 16 – Portfolio Deployment Preparation and Netlify Setup.

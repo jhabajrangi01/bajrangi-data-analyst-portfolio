@@ -10,13 +10,16 @@ function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
       <header>
         <h1>Bajrangi Kumar Jha</h1>
 
         <button
           className="hamburger-menu"
           type="button"
-          aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+          aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={isMenuOpen}
           aria-controls="primary-navigation"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -27,6 +30,7 @@ function App() {
         <nav
           id="primary-navigation"
           className={`nav-menu ${isMenuOpen ? 'active' : ''}`}
+          aria-label="Main navigation"
         >
           <a href="#home" onClick={closeMenu}>Home</a>
           <a href="#about" onClick={closeMenu}>About</a>
@@ -39,30 +43,50 @@ function App() {
         </nav>
       </header>
 
-      <main>
+      <main id="main-content">
+
         <section id="home" className="hero-section">
-          <p className="hero-intro">Hello, I'm</p>
+          <div className="hero-layout">
 
-          <h2>Bajrangi Kumar Jha</h2>
+            <div className="hero-content">
+              <p className="hero-intro">Hello, I'm</p>
 
-          <h3>Aspiring Data Analyst | Power BI Developer</h3>
+              <h2>Bajrangi Kumar Jha</h2>
 
-          <p>
-            I work with SQL, Python, Excel, and Power BI to explore data,
-            discover insights, and create dashboards that support
-            better decision-making.
-          </p>
+              <h3>Aspiring Data Analyst | Power BI Developer</h3>
 
-          <div className="hero-buttons">
-            <a href="#projects" className="primary-btn">
-              View My Projects
-            </a>
+              <p>
+                I work with SQL, Python, Excel, and Power BI to explore data,
+                discover insights, and create dashboards that support
+                better decision-making.
+              </p>
+              <div className="hero-skills">
+                <span>SQL</span>
+                <span>Python</span>
+                <span>Microsoft Excel</span>
+                <span>Power BI</span>
+              </div>
+              <div className="hero-buttons">
+                <a href="#projects" className="primary-btn">
+                  View My Projects
+                </a>
 
-            <a href="#contact" className="secondary-btn">
-              Contact Me
-            </a>
+                <a href="#contact" className="secondary-btn">
+                  Contact Me
+                </a>
+              </div>
+            </div>
+
+            <div className="profile-photo">
+              <img
+                src="/profile.jpg"
+                alt="Bajrangi Kumar Jha - Data Analyst"
+              />
+            </div>
+
           </div>
         </section>
+
 
         <section id="about">
           <h2>About Me</h2>
@@ -80,6 +104,29 @@ function App() {
             business trends. I am looking for opportunities to apply my
             analytical skills and continue learning in the field of data analytics.
           </p>
+          <div className="about-highlights">
+
+            <div className="about-highlight">
+              <h3>MCA</h3>
+              <p>7.5/10 CGPA</p>
+            </div>
+
+            <div className="about-highlight">
+              <h3>BCA</h3>
+              <p>8.00/10 CGPA</p>
+            </div>
+
+            <div className="about-highlight">
+              <h3>2 Projects</h3>
+              <p>Data Analytics Portfolio</p>
+            </div>
+
+            <div className="about-highlight">
+              <h3>Core Skills</h3>
+              <p>SQL, Python, Excel & Power BI</p>
+            </div>
+
+          </div>
         </section>
 
         <section id="skills">
@@ -140,6 +187,96 @@ function App() {
               Overview, Customer Analytics, Order & Product Analytics,
               Sales & Region Analytics.
             </p>
+
+            <div className="case-study">
+              <h4>Project Case Study</h4>
+
+              <div className="case-study-block">
+                <h5>Business Objective</h5>
+                <p>
+                  To analyze retail business performance by understanding
+                  customer behavior, regional revenue, product sales,
+                  order trends, and profitability.
+                </p>
+              </div>
+
+              <div className="case-study-block">
+                <h5>Analysis Performed</h5>
+                <ul>
+                  <li>Customer behavior and lifetime value analysis.</li>
+                  <li>State-wise and city-wise revenue analysis.</li>
+                  <li>Brand and product performance analysis.</li>
+                  <li>Order trends and category performance analysis.</li>
+                </ul>
+              </div>
+
+              <div className="case-study-block">
+                <h5>Data Analysis Workflow</h5>
+
+                <ol className="workflow-list">
+                  <li>
+                    <strong>Data Preparation:</strong>{' '}
+                    Reviewed and prepared retail data for analysis.
+                  </li>
+
+                  <li>
+                    <strong>Database Design:</strong>{' '}
+                    Organized Customer, Order, Order Item and Product tables.
+                  </li>
+
+                  <li>
+                    <strong>SQL Analysis:</strong>{' '}
+                    Analyzed customer, order, product and regional sales data.
+                  </li>
+
+                  <li>
+                    <strong>Python Analysis:</strong>{' '}
+                    Used Python as part of the data analysis workflow.
+                  </li>
+
+                  <li>
+                    <strong>Power BI Visualization:</strong>{' '}
+                    Developed four dashboard sections to present business insights.
+                  </li>
+                </ol>
+              </div>
+
+              <div className="case-study-block">
+                <h5>Key Dashboard KPIs</h5>
+
+                <div className="case-study-kpis">
+                  <div>
+                    <strong>₹1,082.80M</strong>
+                    <span>Total Revenue</span>
+                  </div>
+
+                  <div>
+                    <strong>₹310.38M</strong>
+                    <span>Total Profit</span>
+                  </div>
+
+                  <div>
+                    <strong>10K</strong>
+                    <span>Customers</span>
+                  </div>
+
+                  <div>
+                    <strong>50K</strong>
+                    <span>Orders</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="case-study-block">
+                <h5>Business Value</h5>
+                <p>
+                  The dashboard helps business users compare regional
+                  performance, understand customer segments, identify
+                  product trends, and monitor important sales KPIs
+                  for better decision-making.
+                </p>
+              </div>
+            </div>
 
             <div className="project-gallery">
 
@@ -231,6 +368,67 @@ function App() {
               <li>Evaluated product performance.</li>
               <li>Presented business trends through dashboard visuals.</li>
             </ul>
+
+
+            <div className="case-study">
+              <h4>Project Case Study</h4>
+
+              <div className="case-study-block">
+                <h5>Business Objective</h5>
+                <p>
+                  To analyze sales performance, profitability, product
+                  performance, customer orders, and sales trends to
+                  support data-driven business decisions.
+                </p>
+              </div>
+
+              <div className="case-study-block">
+                <h5>Analysis Performed</h5>
+                <ul>
+                  <li>City-wise sales and geographical performance analysis.</li>
+                  <li>Sales, profit and quantity comparison.</li>
+                  <li>Top and bottom 5 product performance analysis.</li>
+                  <li>Promotion-wise average discount analysis.</li>
+                  <li>Sales trends across the 2020–2024 period.</li>
+                </ul>
+              </div>
+
+              <div className="case-study-block">
+                <h5>Key Dashboard KPIs</h5>
+
+                <div className="case-study-kpis">
+                  <div>
+                    <strong>122M</strong>
+                    <span>Total Sales</span>
+                  </div>
+
+                  <div>
+                    <strong>12.2M</strong>
+                    <span>Total Profit</span>
+                  </div>
+
+                  <div>
+                    <strong>7.1K</strong>
+                    <span>Quantity Sold</span>
+                  </div>
+
+                  <div>
+                    <strong>3.51K</strong>
+                    <span>Number of Orders</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="case-study-block">
+                <h5>Business Value</h5>
+                <p>
+                  The dashboard helps users monitor sales and profit
+                  performance, compare product results, understand
+                  city-wise sales distribution, and evaluate promotion
+                  discounts for better business decision-making.
+                </p>
+              </div>
+            </div>
 
             <h4>Dashboard Screenshots</h4>
 
@@ -355,6 +553,80 @@ function App() {
               jhabajrangi2002@gmail.com
             </a>
           </p>
+
+          <form
+            className="contact-form"
+            onSubmit={(event) => {
+              event.preventDefault()
+
+              const formData = new FormData(event.currentTarget)
+
+              const name = formData.get('name')
+              const email = formData.get('email')
+              const subject = formData.get('subject')
+              const message = formData.get('message')
+
+              const body = `Name: ${name}
+Email: ${email}
+
+Message:
+${message}`
+
+              const gmailUrl =
+                `https://mail.google.com/mail/?view=cm&fs=1&to=jhabajrangi2002@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+
+              window.open(gmailUrl, '_blank', 'noopener,noreferrer')
+            }}
+          >
+            <div className="form-group">
+              <label htmlFor="contact-name">Your Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div className="form-group">
+              <label htmlFor="contact-email">Your Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="Enter your email address"
+                required
+              />
+            </div>
+
+            <div className="form-group">
+              <label htmlFor="contact-subject">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Enter message subject"
+                required
+              />
+            </div>
+
+            <div className="form-group">
+              <label htmlFor="contact-message">Your Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" className="contact-submit">
+              Send Message
+            </button>
+          </form>
+
           <div className="contact-links">
             <a
               href="https://www.linkedin.com/in/bajrangi-kumar-jha-48aa4325a/"
