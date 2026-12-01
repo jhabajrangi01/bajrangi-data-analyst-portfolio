@@ -978,3 +978,60 @@ Portfolio website successfully deployed and made publicly accessible through Net
 
 ### Next Step
 Day 17 – Domain Setup, Custom URL and Website Branding.
+
+
+## Day 17 – Professional URL and Resume Integration
+
+### Objective
+Updated the portfolio website address, verified public access, and integrated the new portfolio URL into the resume.
+
+### Tasks Completed
+
+1. Renamed the Netlify project.
+2. Updated the free Netlify subdomain.
+3. Set production visibility to Public.
+4. Verified website access without Netlify login.
+5. Updated the live website URL in README.md.
+6. Pushed updated README to GitHub.
+7. Added the portfolio URL to the Overleaf resume.
+8. Recompiled and downloaded the updated resume PDF.
+9. Replaced the old resume PDF in the public folder.
+10. Tested View My Resume functionality.
+11. Tested Download My Resume functionality.
+
+### Live Portfolio Website
+
+https://bajrangi-kumar-jha.netlify.app/
+
+### GitHub Repository
+
+https://github.com/jhabajrangi01/bajrangi-data-analyst-portfolio
+
+### Resume Integration
+
+- Resume created using Overleaf and LaTeX.
+- Added clickable Portfolio link.
+- Updated resume PDF on the website.
+- Verified browser viewing and PDF download.
+
+### Deployment Platform
+
+Netlify – Free Subdomain
+
+### Testing Results
+
+- [x] New website URL
+- [x] Public website access
+- [x] README URL update
+- [x] Resume Portfolio hyperlink
+- [x] Updated resume PDF
+- [x] View Resume
+- [x] Download Resume
+
+### Day 17 Status
+
+Professional website URL and resume integration successfully completed.
+
+### Next Step
+
+Day 18 – Search Engine Optimization (SEO) and Google Search Preparation.
